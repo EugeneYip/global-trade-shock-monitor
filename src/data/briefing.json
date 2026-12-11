@@ -78,11 +78,11 @@
   {
     "id": "ai-goods-trade-surge-2025",
     "category": "trend_signal",
-    "headline": "AI-related goods trade grew nearly 40%, dwarfing all other sectors",
-    "headlineZh": "AI相關商品貿易成長近四成，遠超所有其他產業",
-    "body": "The WTO's March 2026 World Trade Report identified AI-related goods—servers, high-bandwidth memory, advanced logic chips, and associated cooling infrastructure—as the fastest-growing trade category, expanding nearly 40% year-on-year versus a 6.5% global merchandise trade average. Taiwan, South Korea and Malaysia are the primary beneficiaries, supplying the GPU, HBM and substrate layers that power the AI buildout.",
-    "bodyZh": "世界貿易組織2026年3月報告將AI相關商品——伺服器、高頻寬記憶體、先進邏輯晶片及散熱基礎設施——列為成長最快的貿易類別，年增近40%，遠超全球商品貿易平均6.5%。台灣、韓國與馬來西亞是最主要的受益方，分別供應GPU、HBM與載板等AI基礎設施核心零件。對台灣而言，這股趨勢意味著即便在傳統貿易戰的陰影下，AI資本支出所帶動的晶片需求仍足以支撐出口動能——但這份韌性高度集中於台積電與少數封測廠，整體供應鏈的脆弱性並未因此減少。",
-    "metric": "+38%",
+    "headline": "Trade in AI-enabling goods grew 21.9% in 2025",
+    "headlineZh": "2025 年 AI 所需商品貿易金額年增 21.9%",
+    "body": "The WTO’s March 2026 Global Trade Outlook and Statistics estimates that trade in AI-enabling goods rose 21.9% year over year to $4.18 trillion in 2025. These goods accounted for 42% of the increase in global merchandise trade value.",
+    "bodyZh": "世界貿易組織 2026 年 3 月《全球貿易展望與統計》估計，2025 年 AI 所需商品的貿易金額年增 21.9%，達 4.18 兆美元。這類商品占全球商品貿易金額增量的 42%。",
+    "metric": "+21.9%",
     "metricDirection": "up",
     "relatedEconomies": [
       "TWN",
@@ -98,10 +98,10 @@
   {
     "id": "us-deficit-unchanged-2025",
     "category": "anomaly",
-    "headline": "The U.S. trade deficit barely changed despite the largest tariff increase in a century",
-    "headlineZh": "近百年最大規模關稅升級，美國貿易逆差幾乎紋風不動",
-    "body": "Despite the largest peacetime tariff increase in U.S. history, the U.S. goods trade deficit barely moved—from $903.5 billion in 2024 to approximately $901.5 billion in 2025, according to BEA preliminary data. The deficit with China fell sharply, but was largely offset by widening deficits with Vietnam, Mexico, Ireland (pharma), and South Korea. The data challenges the policy premise that tariffs reduce overall deficits, as opposed to rerouting them.",
-    "bodyZh": "依據美國經濟分析局初步數據，儘管美國祭出近代史上最大規模的關稅升級，商品貿易逆差幾乎紋風不動——從2024年的9,035億美元，僅微縮至2025年約9,015億美元。對中逆差雖大幅收窄，卻被越南、墨西哥、愛爾蘭（製藥轉口）及韓國的逆差擴大所抵消。這一數據從根本上挑戰了「關稅能縮小整體逆差」的政策前提：關稅重塑的是供應鏈地理，而非貿易總量。對台灣的啟示是：即便美中緊張長期持續，美國對外採購的總規模不會因此大幅萎縮，真正改變的是訂單流向。",
+    "headline": "The U.S. goods and services deficit edged down in 2025",
+    "headlineZh": "2025 年美國商品與服務貿易逆差小幅縮減",
+    "body": "In their February 2026 release, the U.S. Bureau of Economic Analysis and Census Bureau reported that the combined goods and services deficit edged down from $903.5 billion in 2024 to $901.5 billion in 2025. The goods deficit alone rose $25.5 billion to $1,240.9 billion, while the services surplus rose $27.6 billion.",
+    "bodyZh": "依美國經濟分析局與人口普查局 2026 年 2 月發布的資料，商品與服務合計逆差從 2024 年的 9,035 億美元降至 2025 年的 9,015 億美元。同期商品逆差增加 255 億美元，達 1 兆 2,409 億美元；服務順差則增加 276 億美元。",
     "metric": "-0.2%",
     "metricDirection": "neutral",
     "relatedEconomies": [
