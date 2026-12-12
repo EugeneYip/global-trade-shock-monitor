@@ -421,7 +421,7 @@ function generateInsights(flows: TradeFlow[]): BriefingInsight[] {
         headline: `${ECONOMY_NAMES[iso3] ?? iso3}'s ${SECTOR_LABELS[sectorId] ?? sectorId} exports to the U.S. ${verb} ${Math.abs(yoy).toFixed(0)}% in ${latestYear}`,
         headlineZh: `${ECONOMY_NAMES_ZH[iso3] ?? iso3}對美${SECTOR_LABELS_ZH[sectorId] ?? sectorId}出口在${latestYear}年${zhVerb}${Math.abs(yoy).toFixed(0)}%`,
         body: `U.S. imports of ${SECTOR_LABELS[sectorId] ?? sectorId} goods from ${ECONOMY_NAMES[iso3] ?? iso3} ${verb} ${Math.abs(yoy).toFixed(1)}% year-over-year in ${latestYear}, from $${(prior / 1e9).toFixed(1)}B to $${(latest / 1e9).toFixed(1)}B. Source: UN Comtrade.`,
-        bodyZh: `${latestYear}年美國自${ECONOMY_NAMES_ZH[iso3] ?? iso3}進口${SECTOR_LABELS_ZH[sectorId] ?? sectorId}商品年${zhVerb}${Math.abs(yoy).toFixed(1)}%，從${(prior / 1e9).toFixed(1)}億美元${yoy > 0 ? '增至' : '降至'}${(latest / 1e9).toFixed(1)}億美元。資料來源：聯合國商品貿易統計資料庫。`,
+        bodyZh: `${latestYear}年美國自${ECONOMY_NAMES_ZH[iso3] ?? iso3}進口${SECTOR_LABELS_ZH[sectorId] ?? sectorId}商品年${zhVerb}${Math.abs(yoy).toFixed(1)}%，從${(prior / 1e8).toFixed(1)}億美元${yoy > 0 ? '增至' : '降至'}${(latest / 1e8).toFixed(1)}億美元。資料來源：聯合國商品貿易統計資料庫。`,
         metric: `${yoy >= 0 ? '+' : ''}${yoy.toFixed(0)}%`,
         metricDirection: dir,
         relatedEconomies: [iso3],
